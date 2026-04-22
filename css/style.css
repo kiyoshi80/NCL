@@ -234,6 +234,7 @@ header.scrolled {
 .hero-title span {
   background: linear-gradient(120deg, #b8860b, #d4af37); /* 視認性向上のため濃いグラデーションに変更 */
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
